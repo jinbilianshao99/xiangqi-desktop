@@ -1,0 +1,12 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 打包产物
+build/
+dist/
+*.spec.bak
+
+# 编辑器
+.idea/
+.vscode/
